@@ -1,0 +1,6 @@
+{
+  "name": "Dot AI Workspace",
+  "description": "A premium, extremely clean, highly polished webpage-interface AI companion named Dot featuring interactive circular core brains, custom preset tools, and voice support.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
